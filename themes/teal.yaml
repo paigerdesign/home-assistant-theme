@@ -5,11 +5,64 @@ Teal:
   ha-card-border-radius: "12px"
   ha-card-border-width: "1px"
 
+  # Text: smaller headings and tighter lines
+  ha-font-size-xl: "calc(18px * var(--ha-font-size-scale))"
+  ha-font-size-2xl: "calc(20px * var(--ha-font-size-scale))"
+  ha-font-size-3xl: "calc(23px * var(--ha-font-size-scale))"
+  ha-font-size-4xl: "calc(26px * var(--ha-font-size-scale))"
+  ha-font-size-5xl: "calc(32px * var(--ha-font-size-scale))"
+  ha-card-header-font-size: "var(--ha-font-size-l)"
+  ha-line-height-normal: "1.375"
+
+  # Sizes. Each line reads: clamp(computer size, switch at 870px wide, phone size).
+  # Phones keep Home Assistant's own sizes, so everything stays easy to tap.
+  # The exception is buttons: this one setting covers every button size, so small and
+  # large buttons become the same height as the rest.
+
+  # Top bar
+  header-height: "clamp(48px, calc((871px - 100vw) * 100), 56px)"
+
+  # Buttons and icons
+  ha-button-height: "clamp(32px, calc((871px - 100vw) * 100), 40px)"
+  ha-icon-button-size: "clamp(32px, calc((871px - 100vw) * 100), 48px)"
+  mdc-icon-size: "clamp(20px, calc((871px - 100vw) * 100), 24px)"
+  ha-input-search-height: "clamp(32px, calc((871px - 100vw) * 100), 40px)"
+  ha-badge-size: "clamp(32px, calc((871px - 100vw) * 100), 36px)"
+
+  # Side nav and menu rows. Home Assistant takes their height from this spacing step
+  ha-space-10: "clamp(32px, calc((871px - 100vw) * 100), 40px)"
+
+  # Lists and tables
+  ha-row-item-min-height: "clamp(40px, calc((871px - 100vw) * 100), 48px)"
+  ha-row-item-padding-block: "clamp(8px, calc((871px - 100vw) * 100), 12px)"
+  ha-row-item-gap: "clamp(12px, calc((871px - 100vw) * 100), 16px)"
+  ha-combo-box-item-min-height: "clamp(40px, calc((871px - 100vw) * 100), 48px)"
+  ha-combo-box-item-two-line-min-height: "clamp(48px, calc((871px - 100vw) * 100), 64px)"
+  ha-combo-box-item-padding-block: "clamp(8px, calc((871px - 100vw) * 100), 12px)"
+  data-table-row-height: "clamp(40px, calc((871px - 100vw) * 100), 52px)"
+  entities-card-row-gap: "clamp(0px, calc((871px - 100vw) * 100), 8px)"
+
+  # Switches
+  ha-switch-width: "clamp(32px, calc((871px - 100vw) * 100), 48px)"
+  ha-switch-size: "clamp(18px, calc((871px - 100vw) * 100), 24px)"
+  ha-switch-thumb-size: "clamp(14px, calc((871px - 100vw) * 100), 18px)"
+  ha-entity-toggle-switch-width: "clamp(32px, calc((871px - 100vw) * 100), 38px)"
+  ha-entity-toggle-switch-size: "clamp(18px, calc((871px - 100vw) * 100), 20px)"
+
+  # Space above and below a card's title. Home Assistant takes these from its spacing
+  # steps, so other places that use the same steps tighten too
+  ha-space-5: "clamp(16px, calc((871px - 100vw) * 100), 20px)"
+  ha-space-6: "clamp(20px, calc((871px - 100vw) * 100), 24px)"
+
+  # Space between cards
+  ha-view-sections-column-gap: "clamp(16px, calc((871px - 100vw) * 100), 32px)"
+  ha-view-sections-row-gap: "clamp(16px, calc((871px - 100vw) * 100), 24px)"
+
   modes:
     light:
-      # Brand
-      primary-color: "#02796E"
-      accent-color: "#02796E"
+      # Main color: neutral, so teal only appears where it is set below
+      primary-color: "#1C1C1C"
+      accent-color: "#1C1C1C"
       text-primary-color: "#FFFFFF"
       text-accent-color: "#FFFFFF"
 
@@ -31,7 +84,7 @@ Teal:
       ha-color-text-primary: "#1C1C1C"
       ha-color-text-secondary: "#676563"
       ha-color-text-disabled: "#B3B1AE"
-      ha-color-text-link: "#02796E"
+      ha-color-text-link: "#1C1C1C"
 
       # Lines
       divider-color: "rgba(0, 0, 0, 0.12)"
@@ -45,6 +98,55 @@ Teal:
       sidebar-selected-icon-color: "#02796E"
       app-header-background-color: "#F5F3F0"
       app-header-text-color: "#1C1C1C"
+
+      # Neutral scale, used for quiet buttons, fills and borders
+      ha-color-neutral-05: "#171717"
+      ha-color-neutral-10: "#1C1C1C"
+      ha-color-neutral-20: "#2D2D2C"
+      ha-color-neutral-30: "#494847"
+      ha-color-neutral-40: "#555351"
+      ha-color-neutral-50: "#676563"
+      ha-color-neutral-60: "#918F8D"
+      ha-color-neutral-70: "#B3B1AE"
+      ha-color-neutral-80: "#D9D7D4"
+      ha-color-neutral-90: "#E8E6E3"
+      ha-color-neutral-95: "#F5F3F0"
+
+      # Quiet actions stay neutral
+      ha-color-fill-primary-normal-resting: "#E8E6E3"
+      ha-color-fill-primary-normal-hover: "#D9D7D4"
+      ha-color-fill-primary-normal-active: "#E8E6E3"
+      ha-color-on-primary-normal: "#2D2D2C"
+      state-icon-color: "#676563"
+
+      # Teal: the main button
+      wa-color-brand-fill-loud: "#105B51"
+      ha-color-fill-primary-loud-hover: "#02796E"
+      ha-color-fill-primary-loud-active: "#105B51"
+      ha-color-on-primary-loud: "#FFFFFF"
+
+      # Teal: selected rows
+      ha-color-fill-primary-quiet-resting: "#D7EAE8"
+      ha-color-fill-primary-quiet-hover: "#C2DFDC"
+      ha-color-fill-primary-quiet-active: "#D7EAE8"
+      ha-color-on-primary-quiet: "#105B51"
+      ha-color-border-primary-quiet: "#C2DFDC"
+
+      # Teal: switches, checkboxes and radio buttons that are on
+      ha-color-fill-primary-loud-resting: "#02796E"
+      ha-color-border-primary-loud: "#02796E"
+      ha-checkbox-checked-background-color-hover: "#239487"
+      ha-checkbox-checked-icon-color: "#FFFFFF"
+      ha-switch-checked-background-color: "#02796E"
+      ha-switch-checked-background-color-hover: "#239487"
+      ha-switch-checked-border-color: "#02796E"
+      ha-switch-checked-border-color-hover: "#239487"
+      ha-switch-checked-thumb-background-color: "#FFFFFF"
+      ha-switch-checked-thumb-border-color: "#FFFFFF"
+
+      # Teal: the ring around whatever the keyboard is on
+      ha-color-focus: "#239487"
+      ha-color-border-primary-normal: "#239487"
 
       # Messages
       error-color: "#A41815"
@@ -68,11 +170,11 @@ Teal:
       color-5: "#F3B306"
 
     dark:
-      # Brand
-      primary-color: "#2ED0BE"
-      accent-color: "#2ED0BE"
-      text-primary-color: "#0C0D0D"
-      text-accent-color: "#0C0D0D"
+      # Main color: neutral, so teal only appears where it is set below
+      primary-color: "#D4D8D8"
+      accent-color: "#D4D8D8"
+      text-primary-color: "#111313"
+      text-accent-color: "#111313"
 
       # Surfaces
       primary-background-color: "#111313"
@@ -92,7 +194,7 @@ Teal:
       ha-color-text-primary: "#D4D8D8"
       ha-color-text-secondary: "#8D9190"
       ha-color-text-disabled: "#515554"
-      ha-color-text-link: "#2ED0BE"
+      ha-color-text-link: "#D4D8D8"
 
       # Lines
       divider-color: "rgba(255, 255, 255, 0.08)"
@@ -106,6 +208,55 @@ Teal:
       sidebar-selected-icon-color: "#2ED0BE"
       app-header-background-color: "#0C0D0D"
       app-header-text-color: "#D4D8D8"
+
+      # Neutral scale, used for quiet buttons, fills and borders
+      ha-color-neutral-05: "#111313"
+      ha-color-neutral-10: "#1B1D1D"
+      ha-color-neutral-20: "#2B2E2E"
+      ha-color-neutral-30: "#373A3A"
+      ha-color-neutral-40: "#515554"
+      ha-color-neutral-50: "#636767"
+      ha-color-neutral-60: "#8D9190"
+      ha-color-neutral-70: "#AEB2B2"
+      ha-color-neutral-80: "#D4D8D8"
+      ha-color-neutral-90: "#E3E7E6"
+      ha-color-neutral-95: "#F1F4F3"
+
+      # Quiet actions stay neutral
+      ha-color-fill-primary-normal-resting: "#2B2E2E"
+      ha-color-fill-primary-normal-hover: "#373A3A"
+      ha-color-fill-primary-normal-active: "#2B2E2E"
+      ha-color-on-primary-normal: "#D4D8D8"
+      state-icon-color: "#8D9190"
+
+      # Teal: the main button
+      wa-color-brand-fill-loud: "#132825"
+      ha-color-fill-primary-loud-hover: "#12413B"
+      ha-color-fill-primary-loud-active: "#132825"
+      ha-color-on-primary-loud: "#F1F4F3"
+
+      # Teal: selected rows
+      ha-color-fill-primary-quiet-resting: "#132825"
+      ha-color-fill-primary-quiet-hover: "#12413B"
+      ha-color-fill-primary-quiet-active: "#132825"
+      ha-color-on-primary-quiet: "#2ED0BE"
+      ha-color-border-primary-quiet: "#12413B"
+
+      # Teal: switches, checkboxes and radio buttons that are on
+      ha-color-fill-primary-loud-resting: "#239487"
+      ha-color-border-primary-loud: "#239487"
+      ha-checkbox-checked-background-color-hover: "#39A295"
+      ha-checkbox-checked-icon-color: "#FFFFFF"
+      ha-switch-checked-background-color: "#239487"
+      ha-switch-checked-background-color-hover: "#39A295"
+      ha-switch-checked-border-color: "#239487"
+      ha-switch-checked-border-color-hover: "#39A295"
+      ha-switch-checked-thumb-background-color: "#FFFFFF"
+      ha-switch-checked-thumb-border-color: "#FFFFFF"
+
+      # Teal: the ring around whatever the keyboard is on
+      ha-color-focus: "#2ED0BE"
+      ha-color-border-primary-normal: "#2ED0BE"
 
       # Messages
       error-color: "#F1574C"

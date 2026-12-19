@@ -2,7 +2,7 @@
 
 A custom theme for our Home Assistant.
 
-- `themes/` holds the theme: its colors, corners and font names.
+- `themes/` holds the theme: its colors, corners, sizes and font names.
 - `www/teal/` holds the Geist and Geist Mono fonts, the Lucide icons, and `teal.js`, the small script that loads them.
 
 ## How changes go live
