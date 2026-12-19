@@ -1,6 +1,7 @@
 Teal:
   # Shared by light and dark
-  ha-font-family-body: "Inter, Roboto, Noto, sans-serif"
+  ha-font-family-body: "Geist, Roboto, Noto, sans-serif"
+  ha-font-family-code: "Geist Mono, monospace"
   ha-card-border-radius: "12px"
   ha-card-border-width: "1px"
 
