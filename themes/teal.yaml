@@ -1,0 +1,128 @@
+Teal:
+  # Shared by light and dark
+  ha-font-family-body: "Inter, Roboto, Noto, sans-serif"
+  ha-card-border-radius: "12px"
+  ha-card-border-width: "1px"
+
+  modes:
+    light:
+      # Brand
+      primary-color: "#02796E"
+      accent-color: "#02796E"
+      text-primary-color: "#FFFFFF"
+      text-accent-color: "#FFFFFF"
+
+      # Surfaces
+      primary-background-color: "#FCFAF7"
+      secondary-background-color: "#F5F3F0"
+      clear-background-color: "#FCFAF7"
+      card-background-color: "#FFFFFF"
+      ha-color-surface-default: "#FFFFFF"
+      ha-color-surface-low: "#FCFAF7"
+      ha-color-surface-lower: "#F5F3F0"
+      ha-color-form-background: "#F5F3F0"
+      input-fill-color: "#F5F3F0"
+
+      # Text
+      primary-text-color: "#1C1C1C"
+      secondary-text-color: "#676563"
+      disabled-text-color: "#B3B1AE"
+      ha-color-text-primary: "#1C1C1C"
+      ha-color-text-secondary: "#676563"
+      ha-color-text-disabled: "#B3B1AE"
+      ha-color-text-link: "#02796E"
+
+      # Lines
+      divider-color: "rgba(0, 0, 0, 0.12)"
+      outline-color: "rgba(0, 0, 0, 0.12)"
+
+      # Side nav and top bar
+      sidebar-background-color: "#F5F3F0"
+      sidebar-text-color: "#1C1C1C"
+      sidebar-icon-color: "#676563"
+      sidebar-selected-text-color: "#105B51"
+      sidebar-selected-icon-color: "#02796E"
+      app-header-background-color: "#F5F3F0"
+      app-header-text-color: "#1C1C1C"
+
+      # Messages
+      error-color: "#A41815"
+      warning-color: "#A05300"
+      success-color: "#156B28"
+      info-color: "#1259A1"
+
+      # Energy
+      energy-solar-color: "#F3B306"
+      energy-battery-out-color: "#893AEB"
+      energy-battery-in-color: "#CE0374"
+      energy-grid-consumption-color: "#0272D4"
+      energy-grid-return-color: "#239487"
+      energy-non-fossil-color: "#02882E"
+
+      # First colours used in other charts
+      color-1: "#239487"
+      color-2: "#893AEB"
+      color-3: "#CE0374"
+      color-4: "#0272D4"
+      color-5: "#F3B306"
+
+    dark:
+      # Brand
+      primary-color: "#2ED0BE"
+      accent-color: "#2ED0BE"
+      text-primary-color: "#0C0D0D"
+      text-accent-color: "#0C0D0D"
+
+      # Surfaces
+      primary-background-color: "#111313"
+      secondary-background-color: "#1B1D1D"
+      clear-background-color: "#111313"
+      card-background-color: "#161818"
+      ha-color-surface-default: "#161818"
+      ha-color-surface-low: "#111313"
+      ha-color-surface-lower: "#0C0D0D"
+      ha-color-form-background: "#1B1D1D"
+      input-fill-color: "#1B1D1D"
+
+      # Text
+      primary-text-color: "#D4D8D8"
+      secondary-text-color: "#8D9190"
+      disabled-text-color: "#515554"
+      ha-color-text-primary: "#D4D8D8"
+      ha-color-text-secondary: "#8D9190"
+      ha-color-text-disabled: "#515554"
+      ha-color-text-link: "#2ED0BE"
+
+      # Lines
+      divider-color: "rgba(255, 255, 255, 0.08)"
+      outline-color: "rgba(255, 255, 255, 0.08)"
+
+      # Side nav and top bar
+      sidebar-background-color: "#0C0D0D"
+      sidebar-text-color: "#D4D8D8"
+      sidebar-icon-color: "#8D9190"
+      sidebar-selected-text-color: "#2ED0BE"
+      sidebar-selected-icon-color: "#2ED0BE"
+      app-header-background-color: "#0C0D0D"
+      app-header-text-color: "#D4D8D8"
+
+      # Messages
+      error-color: "#F1574C"
+      warning-color: "#E18203"
+      success-color: "#5AC76A"
+      info-color: "#7FAFEA"
+
+      # Energy
+      energy-solar-color: "#FBBD36"
+      energy-battery-out-color: "#9E70EE"
+      energy-battery-in-color: "#DE2982"
+      energy-grid-consumption-color: "#3C90EE"
+      energy-grid-return-color: "#2ED0BE"
+      energy-non-fossil-color: "#39A84D"
+
+      # First colours used in other charts
+      color-1: "#2ED0BE"
+      color-2: "#9E70EE"
+      color-3: "#DE2982"
+      color-4: "#3C90EE"
+      color-5: "#FBBD36"
